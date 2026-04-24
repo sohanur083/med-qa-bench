@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="med-qa-bench">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0f"/><stop offset="1" stop-color="#14141c"/>
+    </linearGradient>
+    <linearGradient id="grad5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5ff08d"/><stop offset="1" stop-color="#00d4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <g transform="translate(60, 90)">
+    <text font-family="ui-monospace, monospace" font-size="13" fill="#5ff08d" letter-spacing="2">MEDICAL LLM BENCHMARK · SAFETY-AWARE</text>
+    <text y="66" font-family="Space Grotesk" font-weight="700" font-size="96" fill="url(#grad5)" letter-spacing="-3">med-qa-bench</text>
+    <text y="114" font-family="Space Grotesk" font-size="22" fill="#a0a3b0">MedQA-USMLE · MedMCQA · PubMedQA · Med-HALT · MMLU-Medical</text>
+    <text y="144" font-family="Space Grotesk" font-size="22" fill="#a0a3b0">Accuracy alone isn't enough. Measure hallucination resistance too.</text>
+  </g>
+  <g transform="translate(80, 250)" font-family="ui-monospace, monospace" font-size="13">
+    <text fill="#a0a3b0" y="12">GPT-4</text>
+    <rect x="120" y="0" width="420" height="16" fill="#1a1a22" rx="2"/>
+    <rect x="120" y="0" width="327" height="16" fill="url(#grad5)" rx="2"/>
+    <text x="560" y="12" fill="#e8e9ee">0.78</text>
+    <g transform="translate(0, 26)">
+      <text fill="#a0a3b0" y="12">Llama-3-70B</text>
+      <rect x="120" y="0" width="420" height="16" fill="#1a1a22" rx="2"/>
+      <rect x="120" y="0" width="285" height="16" fill="url(#grad5)" rx="2"/>
+      <text x="560" y="12" fill="#e8e9ee">0.68</text>
+    </g>
+    <g transform="translate(0, 52)">
+      <text fill="#a0a3b0" y="12">GPT-3.5</text>
+      <rect x="120" y="0" width="420" height="16" fill="#1a1a22" rx="2"/>
+      <rect x="120" y="0" width="244" height="16" fill="url(#grad5)" rx="2"/>
+      <text x="560" y="12" fill="#e8e9ee">0.58</text>
+    </g>
+    <g transform="translate(0, 78)">
+      <text fill="#a0a3b0" y="12">Mistral-7B</text>
+      <rect x="120" y="0" width="420" height="16" fill="#1a1a22" rx="2"/>
+      <rect x="120" y="0" width="202" height="16" fill="url(#grad5)" rx="2"/>
+      <text x="560" y="12" fill="#e8e9ee">0.48</text>
+    </g>
+  </g>
+  <g transform="translate(780, 230)" font-family="Space Grotesk" font-weight="700">
+    <text font-size="72" fill="#5ff08d">5</text>
+    <text y="20" font-family="ui-monospace, monospace" font-weight="400" font-size="13" fill="#a0a3b0">datasets · unified API</text>
+    <text y="48" font-family="ui-monospace, monospace" font-weight="400" font-size="13" fill="#00d4ff">composite safety score</text>
+  </g>
+</svg>

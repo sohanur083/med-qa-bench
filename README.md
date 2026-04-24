@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/hero.svg" alt="MedQA Bench" width="100%" /></p>
+
 # 🏥 MedQA Bench
 
 > **A rigorous benchmark + evaluation harness for medical LLMs.** Curated multi-dataset test suite, causal-rule verification, hallucination-aware scoring. Built by the team behind the [IEEE GenAI4SCH 2025 paper](https://sohanur083.github.io/#publications).
